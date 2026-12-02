@@ -166,13 +166,6 @@ monsters/matti_soulink_s0/anim/matti_soulink_s0.sprite.combat.skel
 monsters/matti_soulink_s0/matti_soulink_s0_A/matti_soulink_s0_A.art.darkest
 monsters/matti_soulink_s0/matti_soulink_s0_A/matti_soulink_s0_A.info.darkest
 panels/icons_equip/trinket/Inv_trinket+matti_trinket_cc.png
-panels/icons_equip/trinket/Old_Aus.png
-panels/icons_equip/trinket/Old_Elta & Pin.png
-panels/icons_equip/trinket/Old_Meg.png
-panels/icons_equip/trinket/Old_Nimi.png
-panels/icons_equip/trinket/Old_Orn.png
-panels/icons_equip/trinket/Old_Pin.png
-panels/icons_equip/trinket/Old_Varo.png
 panels/icons_equip/trinket/inv_trinket+matti_trinket_1.png
 panels/icons_equip/trinket/inv_trinket+matti_trinket_2.png
 panels/icons_equip/trinket/inv_trinket+matti_trinket_3.png
@@ -204,6 +197,7 @@ heroes/rs_matti/rs_matti.art.darkest
 heroes/rs_matti/rs_matti.info.darkest
 raid/camping/rs_matti.camping_skills.json
 shared/buffs/rs_matti.buffs.json
+shared/buffs/rs_matti_Charge.buffs.json
 shared/buffs/rs_matti_Desk.buffs.json
 shared/buffs/rs_matti_Trinket.buffs.json
 shared/trait/rs_matti.trait_library.json

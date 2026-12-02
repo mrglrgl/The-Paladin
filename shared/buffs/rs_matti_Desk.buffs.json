@@ -15,19 +15,6 @@
          }
       },
 	  {
-         "id" : "matti_nova_Desk",
-         "stat_type" : "upgrade_discount",
-         "stat_sub_type" : "matti_nova_desk",
-         "amount" : 0.01,
-         "remove_if_not_active" : false,
-         "rule_type" : "always",
-         "is_false_rule" : false,
-         "rule_data" : {
-            "float" : 0,
-            "string" : ""
-         }
-      },
-	  {
          "id" : "matti_echo_Desk",
          "stat_type" : "upgrade_discount",
          "stat_sub_type" : "matti_echo_desk",
@@ -495,6 +482,32 @@
             "string" : "rsmatti_holyskill"
          },
 			"remove_on_battle_complete": true
+      },
+	  {
+         "id" : "matti_HolyAmp_Tray_EX_Desk",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "matti_HolyAmp_Tray_desk",
+         "amount" : 15,
+         "remove_if_not_active" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "rsmatti_holyskill"
+         }
+      },
+	  {
+         "id" : "matti_HolyAmp_Tray_EX_S_Desk",
+         "stat_type" : "quirk_tag_evolution_duration",
+         "stat_sub_type" : "matti_HolyAmp_Tray_desk",
+         "amount" : 8,
+         "remove_if_not_active" : false,
+         "rule_type" : "skill",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : "rsmatti_holyskill"
+         }
       },
 	  {
          "id" : "matti_Zeal_Desk_A",

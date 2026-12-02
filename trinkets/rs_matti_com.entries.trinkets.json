@@ -5,14 +5,14 @@
          "id" : "matti_trinket_COM",
          "buffs" : 
          [
-			"matti_spawnblock"
+			"matti_Corona_Afflict"
          ],
          "hero_class_requirements":
          [
             "rs_matti"
          ],
 		 "rarity" : "comet",
-         "shard" : 35,
+         "shard" : 15,
          "limit" : 1,
          "origin_dungeon" : ""
 	  }

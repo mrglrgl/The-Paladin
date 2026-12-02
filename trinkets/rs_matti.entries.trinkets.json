@@ -104,7 +104,7 @@
          "id" : "matti_trinket_5",
          "buffs" : 
          [	
-			"matti_Orn_MACC",
+			"matti_Orn_ACC",
 			"matti_Orn_AP",
 			"matti_Orn_AP2",
 			"matti_Orn_Noguard",
@@ -129,9 +129,10 @@
          "id" : "matti_trinket_6",
          "buffs" : 
          [	
-			"matti_Meg_Healup",
-			"matti_Meg_MHP",
-			"matti_Meg_Combatcheck"
+			"matti_Meg_NoAmp",
+			"matti_Meg_EXAmp",
+			"matti_Meg_Desk2",
+			"matti_Meg_Desk3"
          ],
          "hero_class_requirements":
          [

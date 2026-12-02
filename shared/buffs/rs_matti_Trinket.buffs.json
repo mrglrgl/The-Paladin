@@ -338,12 +338,12 @@
          }
       },
 	  {
-         "id" : "matti_Orn_MACC",
+         "id" : "matti_Orn_ACC",
          "stat_type" : "combat_stat_add",
          "stat_sub_type" : "attack_rating",
-         "amount" : 0.12,
+         "amount" : 0.08,
          "remove_if_not_active" : false,
-         "rule_type" : "meleeonly",
+         "rule_type" : "always",
          "is_false_rule" : false,
          "rule_data" : {
             "float" : 0,
@@ -429,44 +429,49 @@
          }
       },
 	  {
-         "id" : "matti_Meg_Healup",
-         "stat_type" : "hp_heal_amount",
-         "stat_sub_type" : "",
-         "amount" : 3,
+         "id" : "matti_Meg_NoAmp",
+         "stat_type" : "effect_chance",
+         "stat_sub_type" : "Matti_Riposte_Buff",
+         "amount" : -5,
          "remove_if_not_active" : false,
          "rule_type" : "always",
          "is_false_rule" : false,
-         "rule_data" : {
-            "float" : 0,
-            "string" : ""
-         }
+         "rule_data" : { "float" : 0, "string" : "" },
+			"has_description" : false
       },
 	  {
-         "id" : "matti_Meg_MHP",
-         "stat_type" : "combat_stat_multiply",
-         "stat_sub_type" : "max_hp",
-         "amount" : -0.15,
+         "id" : "matti_Meg_EXAmp",
+         "stat_type" : "effect_chance",
+         "stat_sub_type" : "Matti_Riposte_Buff_EX",
+         "amount" : 5,
          "remove_if_not_active" : false,
          "rule_type" : "always",
          "is_false_rule" : false,
-         "rule_data" : {
-            "float" : 0,
-            "string" : ""
-         }
+         "rule_data" : { "float" : 0, "string" : "" },
+			"turn_start_additional_effect_ids" : [ "Matti_SmallCharge_EX" ],
+			"description_tooltip_id" : "meg_turnstart_Desk"
       },
 	  {
-         "id" : "matti_Meg_Combatcheck",
-         "stat_type" : "combat_stat_multiply",
-         "stat_sub_type" : "max_hp",
-         "amount" : 0.75,
+         "id" : "matti_Meg_Desk2",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "null",
+         "amount" : 1,
          "remove_if_not_active" : false,
-         "rule_type" : "monster_type_count_min",
-         "is_false_rule" : true,
-         "rule_data" : {
-            "float" : 9,
-            "string" : "mattifakeasdf"
-         },
-		"description_tooltip_id" : "buff_tooltip_matti_meg_emptyhp"
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : { "float" : 0, "string" : "" },
+			"description_tooltip_id" : "meg_crit_Desk"
+      },
+	  {
+         "id" : "matti_Meg_Desk3",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "null",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : { "float" : 0, "string" : "" },
+			"description_tooltip_id" : "meg_keep_Desk"
       },
 	  {
          "id" : "matti_Varo_ActFirst",
@@ -506,6 +511,40 @@
 			"turn_start_additional_effect_ids" : [ "Matti_Varo_Enemy_1", "Matti_Varo_Enemy_2" ]
       },
 	  {
+         "id" : "matti_MegVaro_DBR",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow",
+         "amount" : 0.25,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : {
+            "float" : 0,
+            "string" : ""
+         }
+      },
+	  {
+         "id" : "matti_MegVaro_DBR",
+         "stat_type" : "resistance",
+         "stat_sub_type" : "death_blow",
+         "amount" : 0.25,
+         "remove_if_not_active" : false,
+         "rule_type" : "always",
+         "is_false_rule" : false,
+         "rule_data" : { "float" : 0, "string" : "" }
+      },
+	  {
+         "id" : "matti_MegVaro_Reflection",
+         "stat_type" : "damage_reflect_percent",
+         "stat_sub_type" : "",
+         "amount" : 0.75,
+         "remove_if_not_active" : false,
+         "rule_type" : "in_mode",
+         "is_false_rule" : false,
+         "rule_data" : { "float" : 0, "string" : "matti_Avenge" },
+			"description_tooltip_id" : "megvaro_thorns_Desk"
+      },
+	  {
          "id" : "matti_Nazrin_Scouting",
          "stat_type" : "scouting_chance",
          "stat_sub_type" : "",
@@ -539,6 +578,21 @@
          "is_false_rule" : false,
          "rule_data" : { "float" : 0, "string" : "" },
 			"battle_finished_successfully_additional_effect_ids" : [ "Matti_Nazrin_Loot_Trinket" ]
+      },
+	  {
+         "id" : "matti_Corona_Afflict",
+         "stat_type" : "upgrade_discount",
+         "stat_sub_type" : "null",
+         "amount" : 1,
+         "remove_if_not_active" : false,
+         "rule_type" : "afflicted",
+         "is_false_rule" : true,
+         "rule_data" : { "float" : 0, "string" : "" },
+			"combat_start_additional_effect_ids" : [ "Matti_Crusade" ],
+			"quest_start_additional_effect_ids" : [ "Matti_Crusade" ],
+			"round_end_additional_effect_ids" : [ "Matti_Crusade" ],
+			"turn_start_additional_effect_ids" : [ "Matti_Crusade" ],
+			"description_tooltip_id" : "matti_autoAfflict_Desk"
       },
 	  {
          "id" : "matti_CC_StunR",

@@ -5,6 +5,7 @@
          "id" : "matti_trinket_cc",
          "buffs" : 
          [	
+			"matti_AutoAfflict",
 			"matti_CC_StunR",
 			"matti_CC_DebuffR",
 			"matti_CC_BleedR",

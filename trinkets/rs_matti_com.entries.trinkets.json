@@ -5,7 +5,11 @@
          "id" : "matti_trinket_COM",
          "buffs" : 
          [
-			"matti_Corona_Afflict"
+			"matti_Corona_BurnProt",
+			"matti_Corona_DODGE",
+			"matti_Corona_Init",
+			"matti_Corona_SelfBurn",
+			"matti_Corona_AttackerBurn"
          ],
          "hero_class_requirements":
          [

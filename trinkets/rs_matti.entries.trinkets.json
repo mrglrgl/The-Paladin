@@ -7,30 +7,10 @@
          [	
 			"matti_Pin_PROT",
 			"matti_Pin_Healing",
-			"matti_Pin_PROT_R1",
-			"matti_Pin_Healing_R1",
 			"matti_Pin_PROT_R2",
 			"matti_Pin_Healing_R2",
-			"matti_Pin_Desk"
-         ],
-         "hero_class_requirements":
-         [
-            "rs_matti"
-         ],
-         "rarity" : "mattimouse",
-		 "visual_rarity" : "mattimouse_common",
-         "price" : 0,
-         "limit" : 1,
-         "origin_dungeon" : "crypts"
-      },
-	  {
-         "id" : "matti_trinket_2",
-         "buffs" : 
-         [	
-			"matti_Elta_Healing",
-			"matti_Elta_HolyL",
-			"matti_Elta_HolyH",
-			"matti_spawnblock"
+			"matti_Pin_PROT_R1",
+			"matti_Pin_Healing_R1"
          ],
          "hero_class_requirements":
          [
@@ -46,70 +26,45 @@
          "id" : "matti_trinket_3",
          "buffs" : 
          [	
-			"matti_TPHOLDER_Weald"
+			"matti_Nimi_CRT",
+			"matti_Nimi_Nostealth"
          ],
          "hero_class_requirements":
          [
             "rs_matti"
          ],
-         "set_id" : "matti_set_weald",
+         "set_id" : "matti_set_cove",
          "rarity" : "mattimouse",
 		 "visual_rarity" : "mattimouse_uncommon",
          "price" : 0,
          "limit" : 1,
-         "origin_dungeon" : "weald"
-      },
-	  {
-         "id" : "matti_trinket_45",
-         "buffs" : 
-         [	
-			"matti_Aus_Move",
-			"matti_Aus_Desk",
-			"matti_spawnbock"
-         ],
-         "hero_class_requirements":
-         [
-            "rs_matti"
-         ],
-         "set_id" : "matti_set_weald",
-         "rarity" : "mattimouse",
-		 "visual_rarity" : "mattimouse_uncommon",
-         "price" : 0,
-         "limit" : 1,
-         "origin_dungeon" : "weald",
-		 "attack_skill_additional_effects":
-		 [
-		     "Matti_Trip_Self",
-			 "Matti_Trip_Targ"
-		 ]
+         "origin_dungeon" : "cove"
       },
 	  {
          "id" : "matti_trinket_4",
          "buffs" : 
          [	
-			"matti_TPHOLDER_Weald"
+			"matti_Aus_AP",
+			"matti_Aus_AP2",
+			"matti_Aus_Noguard"
          ],
          "hero_class_requirements":
          [
             "rs_matti"
          ],
-         "set_id" : "matti_set_weald",
+         "set_id" : "matti_set_cove",
          "rarity" : "mattimouse",
 		 "visual_rarity" : "mattimouse_uncommon",
          "price" : 0,
          "limit" : 1,
-         "origin_dungeon" : "weald"
+         "origin_dungeon" : "cove"
       },
 	  {
          "id" : "matti_trinket_5",
          "buffs" : 
-         [	
-			"matti_Orn_ACC",
-			"matti_Orn_AP",
-			"matti_Orn_AP2",
-			"matti_Orn_Noguard",
-			"matti_Orn_Desk_1",
-			"matti_Orn_Desk_2"
+         [
+			"matti_Orn_Move",
+			"matti_Orn_SPD"
          ],
          "hero_class_requirements":
          [
@@ -119,11 +74,7 @@
 		 "visual_rarity" : "mattimouse_rare",
          "price" : 0,
          "limit" : 1,
-         "origin_dungeon" : "cove",
-		 "attack_skill_additional_effects":
-		 [
-			 "Clear Guard Target"
-		 ]
+         "origin_dungeon" : "weald"
       },
 	  {
          "id" : "matti_trinket_6",

@@ -160,15 +160,21 @@ effect: .name "matti_link_s0_wipe"		.target "performer" .chance 1000% .kill_enem
 effect: .name "matti_soulheal"			.target "target" .spawn_target_actor_base_class_id rs_matti .heal_percent 5% .source_heal_type camp_skill
 
 ////// Trinkets \\\\\\
+//// Nimi \\\\
+effect: .name "Matti_Nimi_Aura" .target "performer_group_other" .duration 1 .buff_duration_type combat_end  .buff_ids "matti_Nimi_CRT" "matti_AuraStealth"	.on_hit true .on_miss true .buff_source_type bsrc_quest_failure
+
+//// Aus \\\\
+effect: .name "Matti_Aus_Aura" .target "performer_group_other" .duration 1 .buff_duration_type combat_end  .buff_ids "Matti_AP_Break" "matti_Aus_Noguard"	.on_hit true .on_miss true .buff_source_type bsrc_quest_failure
+
+// Nimi + Aus Set
+effect: .name "Matti_NimiAus_Aura" .target "performer_group_other" .duration 1 .buff_duration_type combat_end  .buff_ids "matti_AuraACC"						.on_hit true .on_miss true .buff_source_type bsrc_quest_failure
+
 
 // Orn
-effect: .name "Matti_Orn_AP_Effect" .target "performer_group_other" .duration 1 .buff_duration_type combat_end  .buff_ids "Matti_AP_Break"	.on_hit true .on_miss true .has_description false .buff_source_type bsrc_quest_failure
 
 effect: .name "Matti_Trip_Self" .target "performer" .chance 100% .duration 4  .combat_stat_buff 1 .speed_rating_add 2	.on_hit true .on_miss false .has_description false
 effect: .name "Matti_Trip_Targ" .target "target" 	.chance 999% .duration 3  .combat_stat_buff 1 .speed_rating_add -2	.on_hit true .on_miss false .has_description false
 
-effect: .name "Matti_Reflect_Bleed" .target "target" 	.chance 999% .steal_buff_stat_type hp_dot_bleed  .swap_source_and_target true 	.on_hit true .on_miss true .has_description false
-effect: .name "Matti_Reflect_Blight" .target "target" 	.chance 999% .steal_buff_stat_type hp_dot_poison  .swap_source_and_target true 	.on_hit true .on_miss true .has_description false
 
 //// Varo \\\\
 // Combat Start: Other Heroes: AAEI + Immunity to "-Crit while Marked"
@@ -186,5 +192,15 @@ effect: .name "Matti_Varo_Enemy_2"		.target "performer_group_other" 	.chance 100
 effect: .name "Matti_Nazrin_Loot_Food"		.target "performer" .chance 100%	.gain_loot "Matti_Nazrin_Food"		.buff_ids "matti_NazTrack" "matti_NazTray"	.buff_source_type bsrc_item			.duration -1 .on_hit true .on_miss true
 effect: .name "Matti_Nazrin_Loot_Trinket"	.target "performer" .chance -300%	.gain_loot "Matti_Nazrin_Trinket"	.buff_ids "matti_NazCOBRA" 					.buff_source_type bsrc_notspecified	.duration -1 .on_hit true .on_miss true
 
-//// CoM \\\\
+//// CC \\\\
 effect: .name "Matti_Crusade"	.target "performer"	.stress 5000 .on_hit true .on_miss true
+effect: .name "Matti_Reflect_Bleed" .target "target" 	.chance 999% .steal_buff_stat_type hp_dot_bleed  .swap_source_and_target true 	.on_hit true .on_miss true .has_description false
+effect: .name "Matti_Reflect_Blight" .target "target" 	.chance 999% .steal_buff_stat_type hp_dot_poison  .swap_source_and_target true 	.on_hit true .on_miss true .has_description false
+
+//// CoM \\\\
+effect: .name "Matti_Coro_TEG"	.target "target_enemy_group"	.chance 1000%	.buff_ids "matti_Coro_COBRA" "matti_CoroBuff" "matti_BurnMark"	.buff_duration_type combat_end .duration 1 .on_hit true .on_miss true .apply_once true .buff_source_type bsrc_quest_failure .queue true
+effect: .name "Matti_Coro_TG"	.target "target_group"			.chance 1000%	.buff_ids "matti_Coro_COBRA" "matti_CoroBuff" "matti_BurnMark"	.buff_duration_type combat_end .duration 1 .on_hit true .on_miss true .apply_once true .buff_source_type bsrc_quest_failure .queue true
+effect: .name "Matti_Coro_PG"	.target "performer_group"		.chance 1000%	.buff_ids "matti_Coro_COBRA" "matti_CoroBuff" "matti_BurnMark"	.buff_duration_type combat_end .duration 1 .on_hit true .on_miss true .apply_once true .buff_source_type bsrc_quest_failure .queue true
+
+effect: .name "Matti_CoroBurn" 	.target "target" .chance 100% .dotBurn 2 .dot_irresistible true .on_hit true .on_miss true .can_apply_on_death true
+effect: .name "Matti_BurnMark"	.target "target" .chance 1000%	.buff_ids "matti_BurnMark"	.buff_duration_type combat_end .duration 1 .on_hit true .on_miss true .apply_once true .buff_source_type bsrc_quest_failure

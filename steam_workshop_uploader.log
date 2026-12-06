@@ -185,7 +185,6 @@ raid/camping/skill_icons/camp_skill_rsmatti_militia_training.png
 raid/camping/skill_icons/camp_skill_rsmatti_patrol.png
 raid/camping/skill_icons/camp_skill_rsmatti_radiance.png
 heroes/rs_matti/Paladin_Ability_Detain.png
-heroes/rs_matti/flagellant_guild_header.png
 heroes/rs_matti/rs_matti.ability.five.png
 heroes/rs_matti/rs_matti.ability.four.png
 heroes/rs_matti/rs_matti.ability.one.png
@@ -195,6 +194,7 @@ heroes/rs_matti/rs_matti.ability.three.png
 heroes/rs_matti/rs_matti.ability.two.png
 heroes/rs_matti/rs_matti.art.darkest
 heroes/rs_matti/rs_matti.info.darkest
+heroes/rs_matti/rs_matti_guild_header.png
 raid/camping/rs_matti.camping_skills.json
 shared/buffs/rs_matti.buffs.json
 shared/buffs/rs_matti_Charge.buffs.json

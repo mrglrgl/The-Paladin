@@ -2,9 +2,10 @@
    "sets":
    [
 	  {
-         "id" : "matti_set_weald",
+         "id" : "matti_set_cove",
          "buffs" : 
          [
+			"matti_NimiAus_ACC"
          ]
       },
 	  {

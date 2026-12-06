@@ -102,8 +102,7 @@
 			},
 			"remove_on_battle_complete": true,
 			"has_description" : false,
-			"is_clear_debuff_valid": false,
-			"fx" : "yinyangorbfx"
+			"is_clear_debuff_valid": false
 	  },
 	  {
 			"id" : "Matti_Reflect_2",
@@ -120,8 +119,7 @@
 			},
 			"remove_on_battle_complete": true,
 			"has_description" : false,
-			"is_clear_debuff_valid": false,
-			"fx" : "yinyangorbfx"
+			"is_clear_debuff_valid": false
 	  },
 	  {
 			"id" : "Matti_Reflect_3",
@@ -138,8 +136,7 @@
 			},
 			"remove_on_battle_complete": true,
 			"has_description" : false,
-			"is_clear_debuff_valid": false,
-			"fx" : "yinyangorbfx"
+			"is_clear_debuff_valid": false
 	  },
 	  {
 			"id" : "Matti_Reflect_4",
@@ -156,8 +153,7 @@
 			},
 			"remove_on_battle_complete": true,
 			"has_description" : false,
-			"is_clear_debuff_valid": false,
-			"fx" : "yinyangorbfx"
+			"is_clear_debuff_valid": false
 	  },
 	  {
 			"id" : "Matti_Reflect_5",
@@ -174,8 +170,7 @@
 			},
 			"remove_on_battle_complete": true,
 			"has_description" : false,
-			"is_clear_debuff_valid": false,
-			"fx" : "yinyangorbfx"
+			"is_clear_debuff_valid": false
 	  },
 	  {
 			"id" : "Matti_HP6",
